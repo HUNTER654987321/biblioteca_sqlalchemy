@@ -1,4 +1,5 @@
 from flask import Flask
+from flask_sqlalchemy import SQLAlchemy 
 from model import db, Autor, Libro, Genero
 from crud import insertar_datos, consultar_datos, actualizar_datos, eliminar_datos
 
